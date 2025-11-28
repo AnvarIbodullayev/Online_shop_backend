@@ -1,0 +1,542 @@
+[
+    {
+        "name": "Elektronika va Gadjetlar",
+        "slug": "elektronika",
+        "parent": null
+    },
+    {
+        "name": "Smartfonlar",
+        "slug": "smartfonlar",
+        "parent": "elektronika"
+    },
+    {
+        "name": "Planshetlar",
+        "slug": "planshetlar",
+        "parent": "elektronika"
+    },
+    {
+        "name": "Noutbuklar",
+        "slug": "noutbuklar",
+        "parent": "elektronika"
+    },
+    {
+        "name": "Kompyuter komponentlari",
+        "slug": "kompyuter-komponentlari",
+        "parent": "elektronika"
+    },
+    {
+        "name": "Audyovizual texnika",
+        "slug": "audyovizual-texnika",
+        "parent": "elektronika"
+    },
+    {
+        "name": "Uy kinoteatri",
+        "slug": "uy-kinoteatri",
+        "parent": "audyovizual-texnika"
+    },
+    {
+        "name": "Quloqchinlar",
+        "slug": "quloqchinlar",
+        "parent": "audyovizual-texnika"
+    },
+    {
+        "name": "Televizorlar",
+        "slug": "televizorlar",
+        "parent": "audyovizual-texnika"
+    },
+    {
+        "name": "Oʻyin konsollari",
+        "slug": "oyin-konsollari",
+        "parent": "elektronika"
+    },
+    {
+        "name": "Uy va Maishiy Texnika",
+        "slug": "uy-texnika",
+        "parent": null
+    },
+    {
+        "name": "Bosh oshxona asboblari",
+        "slug": "oshxona-asboblari",
+        "parent": "uy-texnika"
+    },
+    {
+        "name": "Choynaklar va qahva mashinalari",
+        "slug": "choynak-qahva-mashinalari",
+        "parent": "oshxona-asboblari"
+    },
+    {
+        "name": "Muzlatkichlar",
+        "slug": "muzlatkichlar",
+        "parent": "oshxona-asboblari"
+    },
+    {
+        "name": "Kir yuvish mashinalari",
+        "slug": "kir-yuvish-mashinalari",
+        "parent": "uy-texnika"
+    },
+    {
+        "name": "Changyutgichlar",
+        "slug": "changyutgichlar",
+        "parent": "uy-texnika"
+    },
+    {
+        "name": "Quritkichlar",
+        "slug": "quritkichlar",
+        "parent": "uy-texnika"
+    },
+    {
+        "name": "Klimat nazorati (konditsioner, isitgich)",
+        "slug": "klimat-nazorati",
+        "parent": "uy-texnika"
+    },
+    {
+        "name": "Kiyim-kechak",
+        "slug": "kiyim-kechak",
+        "parent": null
+    },
+    {
+        "name": "Ayollar kiyimi",
+        "slug": "ayollar-kiyimi",
+        "parent": "kiyim-kechak"
+    },
+    {
+        "name": "Erkaklar kiyimi",
+        "slug": "erkaklar-kiyimi",
+        "parent": "kiyim-kechak"
+    },
+    {
+        "name": "Bolalar kiyimi",
+        "slug": "bolalar-kiyimi",
+        "parent": "kiyim-kechak"
+    },
+    {
+        "name": "Sport kiyimi",
+        "slug": "sport-kiyimi",
+        "parent": "kiyim-kechak"
+    },
+    {
+        "name": "Ichki kiyim",
+        "slug": "ichki-kiyim",
+        "parent": "kiyim-kechak"
+    },
+    {
+        "name": "Kurtkalar va palto",
+        "slug": "kurtkalar-palto",
+        "parent": "kiyim-kechak"
+    },
+    {
+        "name": "Poyabzal",
+        "slug": "poyabzal",
+        "parent": "kiyim-kechak"
+    },
+    {
+        "name": "Goʻzallik va Salomatlik",
+        "slug": "gozallik-salomatlik",
+        "parent": null
+    },
+    {
+        "name": "Kosmetika",
+        "slug": "kosmetika",
+        "parent": "gozallik-salomatlik"
+    },
+    {
+        "name": "Soch parvarishi",
+        "slug": "soch-parvarishi",
+        "parent": "gozallik-salomatlik"
+    },
+    {
+        "name": "Teri parvarishi",
+        "slug": "teri-parvarishi",
+        "parent": "gozallik-salomatlik"
+    },
+    {
+        "name": "Parfyumeriya",
+        "slug": "parfyumeriya",
+        "parent": "gozallik-salomatlik"
+    },
+    {
+        "name": "Gigiyena",
+        "slug": "gigiyena",
+        "parent": "gozallik-salomatlik"
+    },
+    {
+        "name": "Sogʻliq va Farmatsiya",
+        "slug": "sogliq-farmatsiya",
+        "parent": null
+    },
+    {
+        "name": "Vitamini va qoʻshimchalar",
+        "slug": "vitamini-qoshimchalar",
+        "parent": "sogliq-farmatsiya"
+    },
+    {
+        "name": "Tibbiy jihozlar",
+        "slug": "tibbiy-jihozlar",
+        "parent": "sogliq-farmatsiya"
+    },
+    {
+        "name": "Shaxsiy himoya vositalari",
+        "slug": "shaxsiy-himoya-vositalari",
+        "parent": "sogliq-farmatsiya"
+    },
+    {
+        "name": "Oziq-ovqat",
+        "slug": "oziq-ovqat",
+        "parent": null
+    },
+    {
+        "name": "Mahsulotlar (yoshangan)",
+        "slug": "yoshangan-mahsulotlar",
+        "parent": "oziq-ovqat"
+    },
+    {
+        "name": "Sabzavot va meva",
+        "slug": "sabzavot-meva",
+        "parent": "oziq-ovqat"
+    },
+    {
+        "name": "Goʻsht va baliq",
+        "slug": "gost-baliq",
+        "parent": "oziq-ovqat"
+    },
+    {
+        "name": "Sut mahsulotlari",
+        "slug": "sut-mahsulotlari",
+        "parent": "oziq-ovqat"
+    },
+    {
+        "name": "Non va pishiriqlar",
+        "slug": "non-pishiriqlar",
+        "parent": "oziq-ovqat"
+    },
+    {
+        "name": "Qandolat va shirinlik",
+        "slug": "qandolat-shirinlik",
+        "parent": "oziq-ovqat"
+    },
+    {
+        "name": "Ichimliklar",
+        "slug": "ichimliklar",
+        "parent": "oziq-ovqat"
+    },
+    {
+        "name": "Sport va Dam Olish",
+        "slug": "sport-dam-olish",
+        "parent": null
+    },
+    {
+        "name": "Sport uskuna",
+        "slug": "sport-uskuna",
+        "parent": "sport-dam-olish"
+    },
+    {
+        "name": "Jismoniy mashqlar jihozlari",
+        "slug": "mashqlar-jihozlari",
+        "parent": "sport-uskuna"
+    },
+    {
+        "name": "Tennis / Stol-tennis",
+        "slug": "tennis-stol-tennis",
+        "parent": "sport-uskuna"
+    },
+    {
+        "name": "Yugurish / Fitness",
+        "slug": "yugurish-fitness",
+        "parent": "sport-uskuna"
+    },
+    {
+        "name": "Velosiped va skeyt",
+        "slug": "velosiped-skeyt",
+        "parent": "sport-uskuna"
+    },
+    {
+        "name": "Dam olish va sayohat",
+        "slug": "dam-olish-sayohat",
+        "parent": "sport-dam-olish"
+    },
+    {
+        "name": "Choʻmich va piknik",
+        "slug": "chomich-piknik",
+        "parent": "dam-olish-sayohat"
+    },
+    {
+        "name": "Kemping jihozlari",
+        "slug": "kemping-jihozlari",
+        "parent": "dam-olish-sayohat"
+    },
+    {
+        "name": "Bolalar va Uy bolasi",
+        "slug": "bolalar-uy-bolasi",
+        "parent": null
+    },
+    {
+        "name": "Bolalar o‘yinniqlari",
+        "slug": "bolalar-oyinlari",
+        "parent": "bolalar-uy-bolasi"
+    },
+    {
+        "name": "Maktab va o‘quv vositalari",
+        "slug": "maktab-vositalari",
+        "parent": "bolalar-uy-bolasi"
+    },
+    {
+        "name": "Bolalar mebeli",
+        "slug": "bolalar-mebeli",
+        "parent": "bolalar-uy-bolasi"
+    },
+    {
+        "name": "Bolalar kiyimi",
+        "slug": "bolalar-kiyimi",
+        "parent": "kiyim-kechak"
+    },
+    {
+        "name": "Uy Dekori va Mebel",
+        "slug": "uy-dekori-mebel",
+        "parent": null
+    },
+    {
+        "name": "Mebel",
+        "slug": "mebel",
+        "parent": "uy-dekori-mebel"
+    },
+    {
+        "name": "Stol va stul",
+        "slug": "stol-stul",
+        "parent": "mebel"
+    },
+    {
+        "name": "Yotoq mebeli",
+        "slug": "yotoq-mebeli",
+        "parent": "mebel"
+    },
+    {
+        "name": "Raflar va shkaflar",
+        "slug": "raflar-shkaflar",
+        "parent": "mebel"
+    },
+    {
+        "name": "Uy dekor elementlari",
+        "slug": "uy-dekor-elementlari",
+        "parent": "uy-dekori-mebel"
+    },
+    {
+        "name": "Chiroqlar va lampalar",
+        "slug": "chiroqlar-lampalar",
+        "parent": "uy-dekori-mebel"
+    },
+    {
+        "name": "Gulliklar va o‘simsilar",
+        "slug": "gulliklar-osimsilar",
+        "parent": "uy-dekori-mebel"
+    },
+    {
+        "name": "Avto va Motor",
+        "slug": "avto-motor",
+        "parent": null
+    },
+    {
+        "name": "Avto ehtiyot qismlari",
+        "slug": "avto-ehtiyot-qismlar",
+        "parent": "avto-motor"
+    },
+    {
+        "name": "Avto aksesuarlar",
+        "slug": "avto-aksesuarlar",
+        "parent": "avto-motor"
+    },
+    {
+        "name": "Motosikllar va skuterlar",
+        "slug": "motosikllar-skuterlar",
+        "parent": "avto-motor"
+    },
+    {
+        "name": "Hayvonlar uchun",
+        "slug": "hayvonlar-uchun",
+        "parent": null
+    },
+    {
+        "name": "Uy hayvonlari oziq-ovqat",
+        "slug": "uy-hayvonlari-oziq-ovqat",
+        "parent": "hayvonlar-uchun"
+    },
+    {
+        "name": "Hayvonlar o‘yinchoqlari",
+        "slug": "hayvonlar-oyinchoqlari",
+        "parent": "hayvonlar-uchun"
+    },
+    {
+        "name": "Hayvonlar parvarishi",
+        "slug": "hayvonlar-parvarishi",
+        "parent": "hayvonlar-uchun"
+    },
+    {
+        "name": "Kitoblar, Toshkent va Media",
+        "slug": "kitoblar-media",
+        "parent": null
+    },
+    {
+        "name": "Kitoblar",
+        "slug": "kitoblar",
+        "parent": "kitoblar-media"
+    },
+    {
+        "name": "Musiqa va audio kitoblar",
+        "slug": "musiqa-audio-kitoblar",
+        "parent": "kitoblar-media"
+    },
+    {
+        "name": "Filmlar va seriallar",
+        "slug": "filmlar-seriallar",
+        "parent": "kitoblar-media"
+    },
+    {
+        "name": "Ofis va ofis jihozlari",
+        "slug": "ofis-jihozlari",
+        "parent": "kitoblar-media"
+    },
+    {
+        "name": "Sovgʻalar va Tadbirlar",
+        "slug": "sovgalar-tadbirlar",
+        "parent": null
+    },
+    {
+        "name": "Sovgʻalar",
+        "slug": "sovgalar",
+        "parent": "sovgalar-tadbirlar"
+    },
+    {
+        "name": "Rasmiy tadbirlar",
+        "slug": "rasmiy-tadbirlar",
+        "parent": "sovgalar-tadbirlar"
+    },
+    {
+        "name": "Tugʻilgan kun sovgʻalari",
+        "slug": "tugilgan-kun-sovgalari",
+        "parent": "sovgalar"
+    },
+    {
+        "name": "Texnologik aksessuarlar",
+        "slug": "texno-aksessuarlar",
+        "parent": null
+    },
+    {
+        "name": "Telefon qoplami",
+        "slug": "telefon-qoplami",
+        "parent": "texno-aksessuarlar"
+    },
+    {
+        "name": "Zaryadlovchilar va kabel",
+        "slug": "zaryadlovchilar-kabel",
+        "parent": "texno-aksessuarlar"
+    },
+    {
+        "name": "Powerbank",
+        "slug": "powerbank",
+        "parent": "texno-aksessuarlar"
+    },
+    {
+        "name": "Smart soatlar",
+        "slug": "smart-soatlar",
+        "parent": "texno-aksessuarlar"
+    },
+    {
+        "name": "Savdo va Biznes",
+        "slug": "savdo-biznes",
+        "parent": null
+    },
+    {
+        "name": "Biznes sovgʻalari",
+        "slug": "biznes-sovgalar",
+        "parent": "savdo-biznes"
+    },
+    {
+        "name": "Ofis mebeli",
+        "slug": "ofis-mebeli",
+        "parent": "savdo-biznes"
+    },
+    {
+        "name": "Qo‘l san’ati va san’at",
+        "slug": "qol-sanati-sanat",
+        "parent": null
+    },
+    {
+        "name": "San’at asarlari",
+        "slug": "sanat-asarlari",
+        "parent": "qol-sanati-sanat"
+    },
+    {
+        "name": "Qo‘l ishchiligi",
+        "slug": "qol-ishchiligi",
+        "parent": "qol-sanati-sanat"
+    },
+    {
+        "name": "Dekorativ hunarmandchilik",
+        "slug": "dekorativ-hunarmandchilik",
+        "parent": "qol-sanati-sanat"
+    },
+    {
+        "name": "Elektr jihozlar uchun ehtiyot qismlar",
+        "slug": "elektr-ehtiyot-qismlar",
+        "parent": null
+    },
+    {
+        "name": "Batareyalar",
+        "slug": "batareyalar",
+        "parent": "elektr-ehtiyot-qismlar"
+    },
+    {
+        "name": "Adapterlar va konvertorlar",
+        "slug": "adapter-konvertor",
+        "parent": "elektr-ehtiyot-qismlar"
+    },
+    {
+        "name": "Seyf va xavfsizlik",
+        "slug": "seyf-xavfsizlik",
+        "parent": null
+    },
+    {
+        "name": "Xavfsizlik kamerasi",
+        "slug": "xavfsizlik-kamerasi",
+        "parent": "seyf-xavfsizlik"
+    },
+    {
+        "name": "Uy xavfsizlik tizimlari",
+        "slug": "uy-xavfsizlik-tizimlari",
+        "parent": "seyf-xavfsizlik"
+    },
+    {
+        "name": "Tugʻilgan kun / Bayram",
+        "slug": "tugilgan-kun-bayram",
+        "parent": null
+    },
+    {
+        "name": "Ballonlar va bezaklar",
+        "slug": "ballon-bezaklar",
+        "parent": "tugilgan-kun-bayram"
+    },
+    {
+        "name": "Karta va sovgʻa qutilari",
+        "slug": "karta-sovga-qutilari",
+        "parent": "tugilgan-kun-bayram"
+    },
+    {
+        "name": "Ijtimoiy va Madaniy Kitoblar",
+        "slug": "ijtimoiy-madaniy-kitoblar",
+        "parent": "kitoblar-media"
+    },
+    {
+        "name": "Kundalik tekstil",
+        "slug": "kundalik-tekstил",
+        "parent": "uy-dekori-mebel"
+    },
+    {
+        "name": "Choyshab va yostiqlar",
+        "slug": "choyshab-yostiqlar",
+        "parent": "kundalik-tekstил"
+    },
+    {
+        "name": "Sochiq va dush matolari",
+        "slug": "sochiq-dush-matolari",
+        "parent": "kundalik-tekstил"
+    }
+]
